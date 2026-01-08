@@ -1,0 +1,32 @@
+{
+  "name": "voice-claude-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for voice input/output in Claude Code",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "voice-claude-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/voice-claude.git"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "voice",
+    "speech",
+    "tts",
+    "stt"
+  ]
+}

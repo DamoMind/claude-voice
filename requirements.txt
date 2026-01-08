@@ -1,0 +1,18 @@
+# voice-claude 依赖
+
+# 菜单栏应用
+rumps>=0.4.0
+
+# 全局快捷键
+pynput>=1.7.6
+
+# macOS 原生 API (语音识别)
+pyobjc-framework-Speech>=9.0
+pyobjc-framework-AVFoundation>=9.0
+pyobjc-core>=9.0
+
+# HTTP 请求 (OpenAI TTS)
+httpx>=0.25.0
+
+# 环境变量
+python-dotenv>=1.0.0

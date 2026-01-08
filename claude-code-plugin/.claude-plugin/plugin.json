@@ -1,0 +1,24 @@
+{
+  "name": "voice-claude",
+  "version": "1.0.0",
+  "description": "Voice interaction for Claude Code - speak commands and hear responses",
+  "author": "voice-claude",
+  "homepage": "https://github.com/voice-claude/voice-claude-plugin",
+  "keywords": ["voice", "speech", "tts", "stt", "accessibility"],
+  "license": "MIT",
+  "engines": {
+    "claude-code": ">=2.0.0"
+  },
+  "components": {
+    "commands": true,
+    "hooks": true,
+    "mcp": true
+  },
+  "dependencies": {
+    "sox": "brew install sox",
+    "whisper-cpp": "brew install whisper-cpp"
+  },
+  "setup": {
+    "postInstall": "cd mcp-server && npm install"
+  }
+}
